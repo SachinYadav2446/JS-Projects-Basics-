@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(0, 0, 0);
+}
+
+:root{
+    --main-color:rgb(209, 151, 122);
+    --primary-color:rgb(67, 35, 22);
+}
+
+button{
+    padding:10px 20px;
+    cursor:pointer;
+    background-color: var(--main-color);
+    border:2px solid white;
+    height:50px;
+    width:160px;
+    transition: ease-in-out 0.5s;
+    border-radius:10px;
+    font-size: 20px;
+}
+button:hover{
+    box-shadow: 3px 3px  white;
+    transform: scale(1.05);
+}
+
+/* navstart */
+nav{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    color:white;
+    font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+    /* font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; */
+    padding-top:20px;
+}
+li{
+    display: inline;
+    list-style: none;
+}
+
+li a{
+    padding:5px;
+    color:rgb(255, 255, 255);
+    text-decoration: none;
+    margin-left:10px;
+}
+
+li a:hover{
+    color:var(--main-color);
+    border-bottom: 2px solid var(--main-color);
+}
+
+/* nav end */
+.header{
+    display: flex;
+    flex-direction: column;
+    background-image: url("mukul-wadhwa-xpo5BggQo3E-unsplash.jpg");
+    height:100vh;
+    background-position: center;
+    /* background-repeat: no-repeat; */
+    background-size: cover;
+    align-items: center;
+    margin-top: 20px;
+    gap:10px;
+    justify-content: space-between;
+}
+.headings{
+    font-family: "Nunito", sans-serif;
+    font-weight: normal;
+    display:flex;
+    position:relative;
+    justify-content: center;
+    
+    margin-top: 20px;
+    
+}
+
+.primaryheading , .mainheading{
+    color:var(--primary-color);
+    font-size:45px ;
+}
+
+.primaryheading{
+    margin-left: 10px;
+    
+}
+
+.main-btn{
+    margin-bottom: 60px;
+}
+
+.main{
+    height:370px;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    border:20px solid black;
+    gap:15px;
+
+}
+.image , .content1{   
+    border:2px solid black;
+    background-color: white;
+    border-radius:10px;
+}
+
+.image{
+    width:35%;
+    background-image: url(shche_-team-0zLbTrvq8Xk-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    border:1px solid white;
+}
+
+.content1{
+    width:65%;
+    padding:30px;
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+}
+
+.p1 ,.p2,.p3,.p4{
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size:17px;
+    
+}
+
+.main2{
+    height:370px;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    border:20px solid black;
+    gap:15px;
+
+}
+.image2 , .content2{   
+    border:2px solid black;
+    background-color: white;
+    border-radius:10px;
+}
+
+.image2{
+    width:35%;
+    background-image: url(ante-samarzija-lsmu0rUhUOk-unsplash.jpg);
+    background-position:bottom;
+    background-size: cover;
+    border:1px solid white;
+}
+
+.content2{
+    width:65%;
+    padding:30px;
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+    
+}
+
+
+.menu{
+    height:600px;
+    margin-top:100px;
+    
+}
+
+
+.iconSection{
+    display: flex;
+    justify-content: space-around;
+    position:relative;
+    z-index: 1;
+    
+}
+
+.icon1,.icon2,.icon3{
+    border:1px solid white;
+    height:100px;
+    width:100px;
+    border-radius:30px;
+}
+
+.icon1{
+    background-image: url(rene-porter-zI27XpN1GdA-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.icon2{
+    background-image: url(jocelyn-morales-JJeb7OHQ7a8-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.icon3{
+    background-image: url(melissa-walker-horn-oFBmmS82kOU-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+
+
+.menudata{
+    
+    display:flex;
+    justify-content: space-around;
+
+}
+
+.menu1,.menu2,.menu3{
+
+    height:400px;
+    width:270px;
+    border:1px solid white;
+    border-radius:20px;
+    margin-top:-50px;
+    position: relative;
+}
+
+.menu1:hover,.menu2:hover,.menu3:hover{
+    transform: scale(1.05);
+    transition: ease-in-out 0.5s;
+    box-shadow: 4px 4px var(--main-color);
+}
+
+.menuHeading{
+    font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+    font-size: 27px;
+    color:var(--main-color);
+    margin-top:70px;
+    text-align: center;
+}
+
+.menucontent{
+    font-size: 18px;
+    color:white;
+    text-align:center;
+    padding:13px;
+    font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.footer{
+    height:200px;
+    border-top: 1px solid white;
+    display: flex;
+    justify-content: space-around;
+}
+
+.contact,.location{
+    
+    margin-top:30px;
+}
+
+.contact>h1,.location>h1{
+    color:aliceblue;
+    font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  
+  font-style: normal;
+  font-size:16px;
+}
