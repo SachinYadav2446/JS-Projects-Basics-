@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+    overflow: hidden;
+}
+
+.main{
+    margin-top:30px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    height: 100vh;
+}
+p{
+    font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-size:50px;
+}
+.container{
+    height:300px;
+    width:600px;
+    background-color: lightblue;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+
+.containerTop{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap:20px;
+}
+
+input{
+    height:30px;
+    width:250px;
+    border-radius:10px ;
+}
+
+button{
+    width:60px;
+    border-radius: 10px;
+}
+
+.task {
+    padding: 8px;
+    border: 1px solid black;
+    margin: 5px 0;
+}
