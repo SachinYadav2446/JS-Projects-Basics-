@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>billSplitter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main">
+        <section class="left">
+            <form>
+                <label>Bill</label>
+                <input type="number" class="totalBill" name="totalBill">
+
+                <p>Select Tip</p>
+                <div class="btnsDiv">
+                    <button type="button" class="fivePercent tipBtn">5%</button>
+                    <button type="button" class="tenPercent tipBtn"">10%</button>
+                    <button type="button"  class="fifteenPercent tipBtn"">15%</button>
+                    <button type="button"   class="twentyPercent tipBtn"">20%</button>
+                    <button type="button" class="twentyFivePercent tipBtn"">25%</button>
+                </div>
+
+                <input name="customTipInput" class="customTipInput" type="number" placeholder="Enter Custom tip in Percentage">
+
+                <label>Number of people</label>
+                <input name="numberOfPeopleInput"  type="number" class="numberofPeopleInput">
+
+                <button type="submit" class="generateBillBtn">Generate Bill</button>
+            </form>
+        </section>
+        <section class="right">
+            <p>Tip amount:<span class="tipAmountOutput">0</span></p>
+
+            <p>Total: <span class="totalOutput">0</span></p>
+
+            <p>Each Person Bill:<span class=eachPersonBillOutput>0</span></p>
+
+            <button class="resetBtn">Reset</button>
+
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
